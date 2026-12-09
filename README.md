@@ -9,3 +9,5 @@ https://quaternius.itch.io/fantasy-props-megakit
 Quaternius: Animation Pack
 https://quaternius.com/packs/universalanimationlibrary.html
 
+Worlds Wothout End: 2D Crafting Components Textures
+https://worldswithoutend.itch.io/consumables
